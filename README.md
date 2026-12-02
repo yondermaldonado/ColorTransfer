@@ -14,3 +14,6 @@ Alineación manual, sin corrección de perspectiva ni calibración de cámara. N
 
 ## Versión móvil PWA
 Publica todos los archivos de esta carpeta en GitHub Pages (Settings > Pages > Deploy from a branch > main / root). Abre la URL HTTPS en Chrome Android o Safari iOS. Espera el aviso de modo sin conexión. Android: menú > Instalar aplicación o Añadir a pantalla de inicio. iOS: Compartir > Añadir a pantalla de inicio. Abre la app instalada una vez con conexión y luego prueba en modo avión. Elige Enviar o Recibir; Ambos permite usar el simulador. No se ha probado físicamente en celulares. El almacenamiento offline puede ser eliminado por el navegador.
+
+## V3
+Marco ajustable, búsqueda de escala y desplazamiento, vista de colores y bloques de 1100 ms. Mantener cámara paralela; no corrige perspectiva ni rotación. Actualizar ambos dispositivos.
